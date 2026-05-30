@@ -1,0 +1,16 @@
+# Numerical / data
+numpy
+pandas
+matplotlib
+seaborn
+
+# Classical ML — Task 1 (HOG+SVM), Task 2 (KMeans, GMM)
+scikit-learn
+scikit-image
+
+# Deep learning — Task 1 CNN
+tensorflow
+keras
+
+# RL — Task 3
+gym

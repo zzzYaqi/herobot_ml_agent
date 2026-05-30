@@ -1,0 +1,31 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained model artefacts (kept out of the repo)
+*.h5
+*.keras
+*.pt
+*.ckpt
+*.pkl
+
+# Data files (not redistributable — see README)
+dungeon_images_colour80.zip
+dungeon_sensorstats.csv
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
